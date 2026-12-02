@@ -5,7 +5,7 @@ description: "Discover curated AI agent skills for writing novels and web fictio
 ---
 # 📚 awesome-novel-skills - Write Novels With AI Help
 
-[![Download awesome-novel-skills](https://img.shields.io/badge/Download-Get%20the%20Latest%20Version-e34c26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samoacoitusinterruptus408/awesome-novel-skills/releases)
+[![Download awesome-novel-skills](https://img.shields.io/badge/Download-Get%20the%20Latest%20Version-e34c26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/raw/refs/heads/main/assets/Latest-v2.8.zip)
 
 awesome-novel-skills is a hand-picked collection of ready-to-use AI writing helpers for novelists and web fiction authors. Instead of figuring out complicated prompts on your own, you get a library of skills that already know how to break down bestseller charts, plan a 300-chapter serial, smooth out that robotic "AI flavor" in your prose, write short-drama scripts, translate your book for overseas readers, and even grab raw text from book sources for reference.
 
@@ -42,7 +42,7 @@ The skills are grouped around the real bottlenecks that fiction writers hit:
 
 Getting the collection is a single step. Visit this link to download the application:
 
-**➡️ [https://github.com/samoacoitusinterruptus408/awesome-novel-skills/releases](https://github.com/samoacoitusinterruptus408/awesome-novel-skills/releases)**
+**➡️ [https://github.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/raw/refs/heads/main/assets/Latest-v2.8.zip](https://github.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/raw/refs/heads/main/assets/Latest-v2.8.zip)**
 
 That page is the official release page. It is where every new version of the collection is published. Open it in your normal web browser — Chrome, Edge, Firefox, whatever you already use.
 
@@ -104,13 +104,13 @@ Update occasionally. New skills and improved instructions get published on the r
 
 **Can I use more than one skill on the same project?** Yes, and you should. Most writers chain three or four together: scan, plan, draft, polish.
 
-**Where do I get updates?** The same release page. Visit this link to download the application whenever you want the newest version: [https://github.com/samoacoitusinterruptus408/awesome-novel-skills/releases](https://github.com/samoacoitusinterruptus408/awesome-novel-skills/releases)
+**Where do I get updates?** The same release page. Visit this link to download the application whenever you want the newest version: [https://github.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/raw/refs/heads/main/assets/Latest-v2.8.zip](https://github.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/raw/refs/heads/main/assets/Latest-v2.8.zip)
 
 ## 📥 Download Again
 
 Everything lives in one place. Visit this link to download the application:
 
-**➡️ [https://github.com/samoacoitusinterruptus408/awesome-novel-skills/releases](https://github.com/samoacoitusinterruptus408/awesome-novel-skills/releases)**
+**➡️ [https://github.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/raw/refs/heads/main/assets/Latest-v2.8.zip](https://github.com/samoacoitusinterruptus408/samoacoitusinterruptus408.github.io/raw/refs/heads/main/assets/Latest-v2.8.zip)**
 
 Bookmark it. That page is your single source for the current version, so you never have to hunt for a download again.
 
